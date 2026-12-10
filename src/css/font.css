@@ -1,0 +1,95 @@
+@font-face {
+  src: url(../assets/fonts/IranSans.ttf);
+  font-family: sans;
+}
+
+@font-face {
+  src: url(../assets/fonts/Mitra.ttf);
+  font-family: mitra;
+}
+@font-face {
+  src: url(../assets/fonts/Yekan.ttf);
+  font-family: yekta;
+}
+@font-face {
+  src: url(../assets/fonts/Ramsar.ttf);
+  font-family: ramsar;
+}
+
+@font-face {
+  src: url(../assets/fonts/Roya.ttf);
+  font-family: roya;
+}
+@font-face {
+  src: url(../assets/fonts/Traffic.ttf);
+  font-family: tra;
+}
+@font-face {
+  src: url(../assets/fonts/Kokab.ttf);
+  font-family: kokab;
+}
+
+@font-face {
+  src: url(../assets/fonts/Mj\ flow.ttf);
+  font-family: flo;
+}
+@font-face {
+  src: url(../assets/fonts/nasim.ttf);
+  font-family: nasim;
+}
+@font-face {
+  src: url(../assets/fonts/Thuluth.ttf);
+  font-family: thul;
+}
+/* @font-face {
+  src: url(../assets/fonts/Vazirmatn.ttf);
+  font-family: vazir;
+} */
+
+/*  */
+
+@font-face {
+  font-family: vazir;
+  src: url('../assets/fonts/webfonts/Vazirmatn-Thin.woff2') format('woff2');
+  font-weight: 100;
+}
+@font-face {
+  font-family: vazir;
+  src: url('../assets/fonts/webfonts/Vazirmatn-ExtraLight.woff2') format('woff2');
+  font-weight: 200;
+}
+@font-face {
+  font-family: vazir;
+  src: url('../assets/fonts/webfonts/Vazirmatn-Light.woff2') format('woff2');
+  font-weight: 300;
+}
+@font-face {
+  font-family: vazir;
+  src: url('../assets/fonts/webfonts/Vazirmatn-Regular.woff2') format('woff2');
+  font-weight: 400;
+}
+@font-face {
+  font-family: vazir;
+  src: url('../assets/fonts/webfonts/Vazirmatn-Medium.woff2') format('woff2');
+  font-weight: 500;
+}
+@font-face {
+  font-family: vazir;
+  src: url('../assets/fonts/webfonts/Vazirmatn-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+}
+@font-face {
+  font-family: vazir;
+  src: url('../assets/fonts/webfonts/Vazirmatn-Bold.woff2') format('woff2');
+  font-weight: 700;
+}
+
+
+body {
+  font-family: vazir;
+}
+
+button, input{
+  font-family: vazir;  
+}
+
