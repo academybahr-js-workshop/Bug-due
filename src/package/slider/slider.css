@@ -1,0 +1,282 @@
+#slider1{
+    width: 88.89%;
+    aspect-ratio: 1280 / 565;
+    /* border: 1px solid #333; */
+    border-radius: 40px;
+    overflow: hidden;
+    position: relative;
+
+
+    display: flex;
+    justify-self: center;
+}
+#slider1 > #gallery1{
+    width: 400%;
+    height: 100%;
+    transition: transform 0.4s ease;
+
+    display: flex;
+    flex-flow: row-reverse nowrap ;
+    position: relative;    
+    flex-shrink: 0;    
+}
+#slider1 > #gallery1 > .items{
+    width: 25%;
+    height: 100%;
+
+    flex-shrink: 0;
+}
+#slider1 > #gallery1 > .items > img{
+    display: block;
+    /* position: absolute; */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#slider1 > .slider-options{
+    z-index: 500; 
+    width: 90%;
+    height: fit-content;
+    /* border: 1px solid #a81e1e;   */
+    position: absolute;
+    bottom: 10%;
+    margin: 0 5%;
+    
+    display: flex;
+    justify-self: center;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
+#slider1 > .slider-options > .btn-holder{
+    width: 92px;
+    height: 36px;
+    /* border: 1px solid #a81e1e; */
+    padding: 0;    
+}
+#slider1 > .slider-options > .btn-holder > #left,
+#slider1 > .slider-options > .btn-holder > #right{
+    height: 36px;
+    width: 36px;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+    border-radius: 100%;
+
+    display: flex;
+    align-items: center;    
+    justify-content: center;       
+}
+#slider1 > .slider-options > #sliderBtns{
+    min-width: 86px;
+    height: 26px;
+    /* border: 1px solid #a81e1e; */
+    padding: 0;
+
+    display: flex;
+    align-items: center;    
+    flex-flow: row nowrap;
+    justify-content: space-between;    
+}
+
+
+#slider1 > .slider-options > #sliderBtns > li{
+    height: 8px;
+    width: 8px;
+    border: 1px solid #ffffff00;
+    border-radius: 100%;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: width 0.4s ease,
+                height 0.4s ease;
+    /* transform-origin: right center; */
+
+    display: flex;
+    align-items: center;    
+    justify-content: center;
+}
+#slider1 > .slider-options > #sliderBtns > .selected{
+    height: 24px;
+    width: 24px;     
+    border: 2px solid #ffffff;
+
+}
+#slider1 > .slider-options > #sliderBtns > li > span{
+    height: 6px;
+    width: 6px;   
+    background-color: #fff;
+    border-radius: 100%;
+    cursor: pointer;    
+    transition: 0.4s;     
+}
+#slider1 > .slider-options > #sliderBtns > li > span:hover{
+    transform: scale(1.5);
+    transition: 0.3s;    
+}
+
+/* #slider1 > #sliderBtns > .selected{
+    padding: 10px;
+    border: 1px solid #fff;
+    border-radius: 100%;
+} */
+.slider-holder{
+    width: 88.89%;
+    aspect-ratio: 1280 / 605;    
+    margin: 70px 0;    
+    /* border: 1px solid #333;   */
+    
+    display: flex;
+    justify-self: center;
+    flex-flow: column;
+
+}
+.slider-holder > .slider-title{
+    width: 100%;
+    margin-bottom: 20px;
+    
+    display: flex;
+    justify-self: center;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;    
+}
+.slider-holder > .slider-title > .title{
+    font-size: 24px;
+    font-weight: 700;
+    color: #08182A;
+    white-space: nowrap;
+    maprgin-right: 10px;    
+}
+.slider-holder > .slider-title > .line{
+    border: 0.5px solid #dbdbdb;
+    width: 80%;
+    height: 0;
+}
+.slider-holder > .slider-title > .more{
+    border: none;
+    width: fit fit-content;
+    /* height: fit-content; */
+    font-size: 16px;
+    font-weight: 400;
+    color: #08182A;
+    background-color: transparent;
+    cursor: pointer;
+    margin: 0;
+    padding: 0 3px;
+
+    display: flex;
+    justify-self: center;
+    flex-flow: row-reverse nowrap;
+    align-items: center;  
+    text-align: center; 
+    white-space: nowrap; 
+    gap: 0; 
+}
+
+#slider2{
+    width: 100%;
+    aspect-ratio: 1280 / 448;
+
+    /* border: 1px solid #333; */
+    overflow: hidden;
+}
+#slider2 > #gallery2{
+    width: 100%;
+    /* position: relative; */
+
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 20px;    
+    transition: transform 0.4s ease;
+}
+#slider2 > #gallery2 > .items{
+    width: calc((100% - 60px) / 4);
+    /* aspect-ratio: 302 / 448;     */
+
+    flex-shrink: 0;
+}
+#slider2 > #gallery2 > .items > img{
+    width: 100%;
+    /* height: 366px; */
+    aspect-ratio: 302 / 366;         
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #DDDDDD;
+}
+.btn-holder{
+    width: 100%;
+    height: 45px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row nowrap;  
+    gap: 24px;  
+}
+.btn-holder > #right2,
+.btn-holder > #left2{
+    border: none;
+    height: 40px;
+    width: 40px;
+    border-radius: 20px;
+    background-color: #E8E8E8;
+    cursor: pointer;
+    transition: 0.2s;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+.btn-holder > #right2:hover,
+.btn-holder > #left2:hover{
+    background-color: #08182A;
+}
+
+#slider3{
+    width: 100%;
+    aspect-ratio: 1280 / 448;
+
+    /* border: 1px solid #333; */
+    overflow: hidden;
+}
+#slider3 > #gallery3{
+    width: 100%;
+    /* position: relative; */
+
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 20px;    
+    transition: transform 0.4s ease;
+}
+#slider3 > #gallery3 > .items{
+    width: calc((100% - 60px) / 4);
+    /* aspect-ratio: 302 / 448;     */
+
+    flex-shrink: 0;
+}
+#slider3 > #gallery3 > .items > img{
+    width: 100%;
+    /* height: 366px; */
+    aspect-ratio: 302 / 366;         
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #DDDDDD;    
+}
+.btn-holder > #right3,
+.btn-holder > #left3{
+    border: none;
+    height: 40px;
+    width: 40px;
+    border-radius: 20px;
+    background-color: #E8E8E8;
+    cursor: pointer;
+    transition: 0.2s;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;       
+}
+.btn-holder > #right3:hover,
+.btn-holder > #left3:hover{
+    background-color: #08182A;
+}

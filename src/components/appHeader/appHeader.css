@@ -1,0 +1,191 @@
+#appHeader{
+    width: 100%;
+    height: 153px;
+    /* border: 1px solid #333; */
+    background-color: #FFFFFF;
+}
+#appHeader > .header-top{
+    width: 100%;
+    height: 89px;
+    /* border: 1px solid #333; */
+    padding: 0 5%;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-flow: row; 
+    justify-content: space-between;
+    align-items: center;
+    /* gap: 20%; */
+}
+#appHeader > .header-top > .logo{
+    width: 69px;
+    height: 37px;
+    /* border: 1px solid #333; */
+    cursor: pointer;
+
+    display: flex;
+    flex-flow: row; 
+    justify-content: center;
+    align-items: center;
+}
+#appHeader > .header-top > .logo > .icon{
+    width: 26px;
+    height: 26px;  
+    margin-left: 5px;  
+}
+#appHeader > .header-top > .logo > h2{
+    font-size: 24px;
+    font-weight: 400; 
+    color: #FE8B1E;    
+}
+#appHeader > .header-top > .search{
+    width: 31%;
+    height: 49px;
+    position: relative;
+    /* border: 1px solid #333; */
+}
+#appHeader > .header-top > .search > #searchBox{
+    width: 100%;
+    height: 100%;
+    border: 1px solid #e0e0e0e0;
+    outline: none;
+    border-radius: 50px;
+    background-color: #ececec;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    padding-right: 16px;
+    font-size: 16px;
+    font-weight: 400;    
+    color: #4C4C4C;
+
+    display: flex;
+    flex-flow: row; 
+    justify-content: center;
+}
+#appHeader > .header-top > .search > #searchBtn{
+    position: absolute;
+    z-index: 1000;
+    top: 50%;
+    transform: translateY(-45%);
+    left: -10px;    
+    border-radius: 100%;
+    border: none;
+    outline: none;
+    width: 32px;
+    height: 32px;   
+    cursor: pointer;
+    transition: 0.1s;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#appHeader > .header-top > .search > #searchBtn:hover{
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 2px rgba(17, 17, 17, 0.4);    
+}
+#appHeader > .header-top > .search > #searchBtn > .icon{
+    width: 24px;
+    height: 24px;    
+
+}
+#appHeader > .header-top > .auth{
+    width: 126px;
+    height: 49px;    
+    /* border: 1px solid #333;     */
+}
+#appHeader > .header-top > .auth > #authBtn{
+    width: 100%;
+    height: 100%;  
+    border-radius: 18px;  
+    font-size: 16px;
+    font-weight: 400;
+    color: #08182A;
+    border: 1.5px solid #08182A;
+    cursor: pointer;
+    background-color: #FFFFFF;    
+}
+#appHeader > .header-top > .auth > #authBtn:hover{
+    background-color: #F8F8F8;
+    box-shadow: inset 0 1px 2px rgba(17, 17, 17, 0.4);    
+}
+#appHeader > .header-bottom{
+    width: 100%;
+    height: 64px;
+    /* border: 1px solid #333; */
+    padding: 0 5%;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-flow: row; 
+    justify-content: space-between;
+    align-items: center;
+    /* gap: 48%; */
+}
+#appHeader > .header-bottom > #header-nav{
+    min-width: 29%;
+    height: 32px;
+    /* border: 1px solid #880000; */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    flex-flow: row nowrap; 
+    justify-content: space-between;
+    align-items: center;
+    gap: clamp(12px, 2vw, 40px);
+}
+#appHeader > .header-bottom > #header-nav > .btn{
+    /* border: 1px solid #000000; */
+    font-size: 20px;
+    font-weight: 400;
+    color: #646464;
+    cursor: pointer;
+    padding: 3px 0;
+    border-radius: 10px;
+    /* margin-left: 15px; */
+
+
+    display: flex;
+    flex-flow: row nowrap; 
+    justify-content: space-between;
+    align-items: center;
+    white-space: nowrap;
+}
+#appHeader > .header-bottom > #header-nav > .btn:hover{
+    background-color: #F8F8F8;
+    box-shadow: inset 0 1px 2px rgba(17, 17, 17, 0.4);
+}
+#appHeader > .header-bottom > #header-nav > .selected-btn{
+    color: #08182A;    
+    font-size: 20px;
+    font-weight: 700;    
+}
+#appHeader > .header-bottom > .header-btns{
+    width: 105px;
+    height: 40px;
+    /* border: 1px solid #880000; */
+
+    display: flex;
+    flex-flow: row; 
+    justify-content: space-between;
+    align-items: center;
+}
+#appHeader > .header-bottom > .header-btns > .btns{
+    width: 40px;
+    height: 40px;
+    border: 1.5px solid #08182A;
+    border-radius: 100%;
+    cursor: pointer;
+    background-color: #FFFFFF;    
+
+
+    display: flex;
+    flex-flow: row; 
+    justify-content: center;
+    align-items: center;
+}
+#appHeader > .header-bottom > .header-btns > .btns:hover{
+    background-color: #F8F8F8;
+    box-shadow: inset 0 1px 2px rgba(17, 17, 17, 0.4);    
+}

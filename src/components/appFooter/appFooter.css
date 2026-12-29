@@ -1,0 +1,98 @@
+#appFooter{
+    height: 420px;
+    background-color: #08182A;
+    color: #ffffff;
+}
+#appFooter > .footer-content{
+    height: 355px;
+    box-sizing: border-box;
+    padding: 0 5%;        
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: row nowrap;
+}
+#appFooter > .footer-content > .footer-links{
+    height: 195px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    flex-flow: row nowrap;
+    gap: clamp(12px, 4vw, 90px);    
+}
+#appFooter > .footer-content > .footer-links > .footer-description{
+    /* color: #000; */
+    width: 231px;
+
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-flow: row wrap;    
+}
+#appFooter > .footer-content > .footer-links > .footer-description > .icon{
+    font-size: 24px;
+    font-weight: 700;
+    color: #FE8B1E;   
+    
+    display: flex;  
+    flex-flow: row;
+    justify-content: space-between;
+    align-items: center;    
+    gap: 6px;    
+}
+#appFooter > .footer-content > .footer-links > .footer-description > p,
+#appFooter > .footer-content > .footer-links > .section > .links{
+    font-size: 16px;
+    font-weight: 400;
+}
+#appFooter > .footer-content > .footer-links > .section{
+
+    gap: 10px;
+    display: flex; 
+    flex-flow: column wrap;    
+}
+#appFooter > .footer-content > .footer-links > .section > h3{
+    font-size: 20px;
+    font-weight: 700;
+}    
+#appFooter > .footer-content > .footer-links > .section > .links{
+    cursor: pointer;
+}
+#appFooter > .footer-content > .footer-icons{
+    width: 180px;
+    height: 180px;
+    box-sizing: border-box;    
+
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    flex-flow: row wrap;     
+    gap: 11.1%;  
+}
+#appFooter > .footer-content > .footer-icons > .icon{
+    width: 44.4%;
+    height: 44.4%;
+    background-color: #B3B8BE;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+#appFooter > .footer-bottom{
+    height: 65px;
+    background-color: #040B13;
+    box-sizing: border-box;
+    padding: 0 5%;  
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#appFooter > .footer-bottom > .social{
+    display: flex;  
+    flex-flow: row-reverse;
+    justify-content: space-between;
+    align-items: center;    
+    gap: 20px;
+}

@@ -1,0 +1,42 @@
+.rightArrow,
+.leftArrow,
+.rightArrow2,
+.leftArrow2
+.rightArrow3
+.leftArrow3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.leftArrow > svg,
+.leftArrow2 > svg{
+    transform: rotate(180deg);
+}
+
+.rightArrow > svg path,
+.leftArrow > svg path{
+    stroke: #ffffff;
+    transition: 0.2s;
+}
+
+.rightArrow:hover > svg path,
+.leftArrow:hover > svg path{
+    stroke: #A5A5A5;
+}
+
+.rightArrow2 > svg path,
+.leftArrow2 > svg path{
+    stroke: #4C4C4C;
+    transition: 0.2s;
+}
+
+.rightArrow2:hover > svg path,
+.leftArrow2:hover > svg path{
+    stroke: #ffffff;
+}
+
+.rightArrow3 > svg path,
+.leftArrow3 > svg path{
+    stroke: #08182A;
+    transition: 0.2s;
+}
