@@ -150,9 +150,10 @@ return`
 `;
 };
 
-// slider engin
 
-const sliderPositions = new WeakMap();
+// Slider engine
+
+const sliderIndexes = new WeakMap();
 
 export const sliderEngine = (sliderId) => {
 
@@ -170,7 +171,48 @@ export const sliderEngine = (sliderId) => {
 
     if (!holder) return;
 
-    sliderPositions.set(gallery, 0);
+    const items = gallery.querySelectorAll(".items");
+    if (!items.length) return;
+
+    sliderIndexes.set(gallery, 0);
+
+    const updateSlider = () => {
+
+        const itemWidth = items[0].getBoundingClientRect().width;
+
+        const gap = isMainSlider
+            ? 0
+            : parseFloat(getComputedStyle(gallery).columnGap) || 0;
+
+        const step = itemWidth + gap;
+
+        const visibleItems = Math.round(
+            (slider.clientWidth + gap) / step
+        );
+
+        const maxIndex = Math.max(
+            0,
+            items.length - visibleItems
+        );
+
+        let index = sliderIndexes.get(gallery);
+
+        index = Math.min(index, maxIndex);
+
+        const pos = index * step;
+
+        gallery.style.transform = `translateX(${pos}px)`;
+
+        if (isMainSlider) {
+
+            const dots = holder.querySelectorAll("#sliderBtns li");
+
+            dots.forEach((dot, i) => {
+                dot.classList.toggle("selected", i === index);
+            });
+
+        }
+    };
 
     holder.addEventListener("click", (event) => {
 
@@ -183,24 +225,14 @@ export const sliderEngine = (sliderId) => {
 
             const index = dots.indexOf(dot);
 
-            const item = gallery.querySelector(".items");
-            if (!item) return;
+            if (index === -1) return;
 
-            const itemWidth = item.getBoundingClientRect().width;
+            sliderIndexes.set(gallery, index);
 
-            const pos = index * itemWidth;
-
-            sliderPositions.set(gallery, pos);
-
-            gallery.style.transform = `translateX(${pos}px)`;
-
-            dots.forEach((el, i) => {
-                el.classList.toggle("selected", i === index);
-            });
+            updateSlider();
 
             return;
         }
-
 
         // Navigation buttons
         const button = event.target.closest(
@@ -209,10 +241,9 @@ export const sliderEngine = (sliderId) => {
 
         if (!button || !holder.contains(button)) return;
 
-        const item = gallery.querySelector(".items");
-        if (!item) return;
+        let index = sliderIndexes.get(gallery);
 
-        const itemWidth = item.getBoundingClientRect().width;
+        const itemWidth = items[0].getBoundingClientRect().width;
 
         const gap = isMainSlider
             ? 0
@@ -220,47 +251,43 @@ export const sliderEngine = (sliderId) => {
 
         const step = itemWidth + gap;
 
-        const maxMove = gallery.scrollWidth - slider.clientWidth;
+        const visibleItems = Math.round(
+            (slider.clientWidth + gap) / step
+        );
 
-        let pos = sliderPositions.get(gallery);
+        const maxIndex = Math.max(
+            0,
+            items.length - visibleItems
+        );
 
         if (button.id.startsWith("right")) {
 
-            pos += step;
+            index++;
 
-            if (pos >= maxMove) {
-                pos = 0;
+            if (index > maxIndex) {
+                index = 0;
             }
 
         } else if (button.id.startsWith("left")) {
 
-            pos -= step;
+            index--;
 
-            if (pos < 0) {
-                pos = maxMove;
+            if (index < 0) {
+                index = maxIndex;
             }
 
         } else {
             return;
         }
 
-        sliderPositions.set(gallery, pos);
+        sliderIndexes.set(gallery, index);
 
-        gallery.style.transform = `translateX(${pos}px)`;
-
-        // Update pagination dots
-        if (isMainSlider) {
-
-            const dots = holder.querySelectorAll("#sliderBtns li");
-
-            const index = Math.round(pos / itemWidth);
-
-            dots.forEach((dot, i) => {
-                dot.classList.toggle("selected", i === index);
-            });
-
-        }
+        updateSlider();
 
     });
 
+    // Recalculate position when window resizes
+    window.addEventListener("resize", updateSlider);
+
 };
+
